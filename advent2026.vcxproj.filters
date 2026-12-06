@@ -21,7 +21,7 @@
     <ClCompile Include="day1.ixx">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\source\repos\day1.cxx">
+    <ClCompile Include="day1.cxx">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

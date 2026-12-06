@@ -140,8 +140,8 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\source\repos\day1.cxx" />
     <ClCompile Include="advent2026.cpp" />
+    <ClCompile Include="day1.cxx" />
     <ClCompile Include="day1.ixx" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
