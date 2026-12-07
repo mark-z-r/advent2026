@@ -143,6 +143,8 @@
     <ClCompile Include="advent2026.cpp" />
     <ClCompile Include="day1.cxx" />
     <ClCompile Include="day1.ixx" />
+    <ClCompile Include="day2.ixx" />
+    <ClCompile Include="day2.cxx" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
