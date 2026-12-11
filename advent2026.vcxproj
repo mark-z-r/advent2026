@@ -112,6 +112,11 @@
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp23</LanguageStandard>
       <BuildStlModules>true</BuildStlModules>
+      <Optimization>Disabled</Optimization>
+      <IntrinsicFunctions>false</IntrinsicFunctions>
+      <FavorSizeOrSpeed>
+      </FavorSizeOrSpeed>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -129,7 +134,8 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard>stdcpp23</LanguageStandard>
+      <BuildStlModules>true</BuildStlModules>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -141,10 +147,21 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="advent2026.cpp" />
+    <ClCompile Include="day.ixx" />
     <ClCompile Include="day1.cxx" />
     <ClCompile Include="day1.ixx" />
     <ClCompile Include="day2.ixx" />
     <ClCompile Include="day2.cxx" />
+    <ClCompile Include="day3.ixx" />
+    <ClCompile Include="day3.cxx" />
+    <ClCompile Include="day4.cxx" />
+    <ClCompile Include="day4.ixx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="dat\day1_input.txt" />
+    <Text Include="dat\day2_input.txt" />
+    <Text Include="dat\day3_input.txt" />
+    <Text Include="dat\day4_input.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

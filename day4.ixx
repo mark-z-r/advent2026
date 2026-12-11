@@ -1,0 +1,14 @@
+export module day4;
+import day;
+import std;
+
+export class day4_solver : public day_solver {
+public:
+	constexpr int day_number() const override { return 4; }
+
+	int solve_part1() override;
+	int solve_part2() override;
+	day4_solver();
+private:
+	std::vector<std::vector<char>> barcodes;
+};

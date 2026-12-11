@@ -2,9 +2,8 @@ module day1;
 import std;
 namespace views = std::ranges::views;
 
-namespace day1 {
 	typedef short container_id;
-	int solve_part1() {
+	int day1_solver::solve_part1() {
 		std::ifstream input_file("dat/day1_input.txt");
 		std::array<int, 1000> counts{};
 		std::array<container_id, 3> leaderboard{ 0,0,0 };
@@ -29,7 +28,7 @@ namespace day1 {
 		}
 		return leaderboard[0] * leaderboard[1] * leaderboard[2];
 	}
-	int solve_part2() {
+	int day1_solver::solve_part2() {
 		std::ifstream input_file("dat/day1_input.txt");
 		std::array<int, 1000> counts{};
 		std::array<container_id, 3> leaderboard{ -1,-1,-1 };
@@ -57,4 +56,3 @@ namespace day1 {
 		}
 		return leaderboard[0] * leaderboard[1] * leaderboard[2];
 	}
-}

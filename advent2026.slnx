@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="advent2026.vcxproj" />
+  <Project Path="advent2026.vcxproj" Id="0487423c-fd22-4732-8ec5-a646980f41d6" />
 </Solution>

@@ -4,12 +4,21 @@
 import std;
 import day1;
 import day2;
+import day3;
+import day4;
+import day;
+
+void print_solutions(day_solver* const day) {
+	std::print("Day {} Solution Part 1: {}\n", day->day_number(), day->solve_part1());
+	std::print("Day {} Solution Part 2: {}\n", day->day_number(), day->solve_part2());
+}
 
 int main()
 {
 	std::print("Hello Advent of Code 2026!\n");
-	std::print("Day 1 Solution Part 1: {}\n", day1::solve_part1());
-	std::print("Day 1 Solution Part 2: {}\n", day1::solve_part2());
-	std::print("Day 2 Solution Part 1: {}\n", day2::solve_part1());
-	std::print("Day 2 Solution Part 2: {}\n", day2::solve_part2());
+	day_solver* const days[] = { new day1_solver(), new day2_solver(), new day3_solver(), new day4_solver() };
+	for (day_solver* const day : days) {
+		print_solutions(day);
+	}
+	return 0;
 }

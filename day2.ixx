@@ -1,6 +1,9 @@
 export module day2;
+import day;
 
-namespace day2 {
-	export int solve_part1();
-	export int solve_part2();
-}
+export class day2_solver : public day_solver {
+public:
+	constexpr int day_number() const override { return 2; }
+	int solve_part1() override;
+	int solve_part2() override;
+};
