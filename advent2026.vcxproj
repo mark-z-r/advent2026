@@ -156,12 +156,14 @@
     <ClCompile Include="day3.cxx" />
     <ClCompile Include="day4.cxx" />
     <ClCompile Include="day4.ixx" />
+    <ClCompile Include="Day5.ixx" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="dat\day1_input.txt" />
     <Text Include="dat\day2_input.txt" />
     <Text Include="dat\day3_input.txt" />
     <Text Include="dat\day4_input.txt" />
+    <Text Include="dat\day5_input.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

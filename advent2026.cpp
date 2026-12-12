@@ -6,6 +6,7 @@ import day1;
 import day2;
 import day3;
 import day4;
+import Day5;
 import day;
 
 void print_solutions(day_solver* const day) {
@@ -16,7 +17,7 @@ void print_solutions(day_solver* const day) {
 int main()
 {
 	std::print("Hello Advent of Code 2026!\n");
-	day_solver* const days[] = { new day1_solver(), new day2_solver(), new day3_solver(), new day4_solver() };
+	day_solver* const days[] = { new day1_solver(), new day2_solver(), new day3_solver(), new day4_solver(), new day5_solver() };
 	for (day_solver* const day : days) {
 		print_solutions(day);
 	}
