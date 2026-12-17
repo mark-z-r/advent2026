@@ -1,11 +1,11 @@
-export module Day5;
+export module day5;
 import day;
 import std;
 
 export class day5_solver : public day_solver {
 public:
 	constexpr int day_number() const override { return 5; }
-	int solve_part1()  override {
+	std::string solve_part1()  override {
 		std::unordered_set<int> results;
 		for (int i = 0; i < buttons.size(); ++i) {
 			int input = 0;
@@ -25,11 +25,11 @@ public:
 				}
 			}
 		}
-		return std::reduce(results.begin(), results.end(), 0, std::plus<int>());
+		return std::to_string(std::reduce(results.begin(), results.end(), 0, std::plus<int>()));
 	}
 
 
-	int solve_part2() override {
+	std::string solve_part2() override {
 		bool reachable[10000] = { false };
 		reachable[0] = true; 
 		int total = 0;
@@ -53,7 +53,7 @@ public:
 				total += n;
 			}
 		}
-		return total;
+		return std::to_string(total);
 	}
 
 	day5_solver() {

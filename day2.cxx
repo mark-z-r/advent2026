@@ -20,7 +20,7 @@ static constexpr int index_of(char c) {
 		return -1;
 	}
 }
-int day2_solver::solve_part1() {
+std::string day2_solver::solve_part1() {
 	std::ifstream input_file("dat/day2_input.txt");
 	int previous_index = 0;
 	int total_distance = 0;
@@ -33,10 +33,10 @@ int day2_solver::solve_part1() {
 		total_distance += distance;
 		previous_index = current_index;
 	}
-	return total_distance;
+	return std::to_string(total_distance);
 }
 
-int day2_solver::solve_part2() {
+std::string day2_solver::solve_part2() {
 	std::ifstream input_file("dat/day2_input.txt");
 	int counts[] = { 1, 0, 0, 0, 0, 0 }; // start with 1 red, 0 orange, 0 yellow, 0 green, 0 blue, 0 violet
 	for (char c : std::ranges::istream_view<char>(input_file)) {
@@ -70,5 +70,5 @@ int day2_solver::solve_part2() {
 		}
 
 	}
-	return max_distance;
+	return std::to_string(max_distance);
 }

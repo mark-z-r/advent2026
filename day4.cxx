@@ -22,8 +22,8 @@ bool matches_barcode(const std::vector<char>& instructions, const std::vector<ch
 	return true;
 }
 
-int day4_solver::solve_part1() {
-	return -1; // slow brute force solution, but it works for the small input size
+std::string day4_solver::solve_part1() {
+	return "Skipped"; // slow brute force solution, but it works for the small input size
 	int total_instructions = 0;
 	for (std::vector<char> barcode : barcodes) {
 		std::vector<char> instructions{};
@@ -42,10 +42,10 @@ int day4_solver::solve_part1() {
 		}
 		next_barcode:
 	}
-	return total_instructions;
+	return std::to_string(total_instructions);
 }
 
-int day4_solver::solve_part2() {
+std::string day4_solver::solve_part2() {
 	std::vector<char> barcode;
 	for (std::vector<char> partial_barcode : barcodes) {
 		barcode.append_range(partial_barcode);
@@ -64,8 +64,8 @@ int day4_solver::solve_part2() {
 				}
 			}
 		} // if we get here, we have a match
-		return length; // early return, since we are looking for the shortest length
+		return std::to_string(length); // early return, since we are looking for the shortest length
 		next_length:
 	}
-	return -1; // should never happen
+	return "Error"; // should never happen
 }

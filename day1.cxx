@@ -3,7 +3,7 @@ import std;
 namespace views = std::ranges::views;
 
 	typedef short container_id;
-	int day1_solver::solve_part1() {
+	std::string day1_solver::solve_part1() {
 		std::ifstream input_file("dat/day1_input.txt");
 		std::array<int, 1000> counts{};
 		std::array<container_id, 3> leaderboard{ 0,0,0 };
@@ -26,9 +26,9 @@ namespace views = std::ranges::views;
 			}
 
 		}
-		return leaderboard[0] * leaderboard[1] * leaderboard[2];
+		return std::to_string(leaderboard[0] * leaderboard[1] * leaderboard[2]);
 	}
-	int day1_solver::solve_part2() {
+	std::string day1_solver::solve_part2() {
 		std::ifstream input_file("dat/day1_input.txt");
 		std::array<int, 1000> counts{};
 		std::array<container_id, 3> leaderboard{ -1,-1,-1 };
@@ -54,5 +54,5 @@ namespace views = std::ranges::views;
 			}
 
 		}
-		return leaderboard[0] * leaderboard[1] * leaderboard[2];
+		return std::to_string(leaderboard[0] * leaderboard[1] * leaderboard[2]);
 	}

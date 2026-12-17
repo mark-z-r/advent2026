@@ -16,7 +16,7 @@ day3_solver::day3_solver()
 	}
 }
 
-int day3_solver::solve_part1()
+std::string day3_solver::solve_part1()
 {
 	int total_squares = 0;
 	for (size_t i = 0; i < input.size() - 1; ++i) {
@@ -32,10 +32,10 @@ int day3_solver::solve_part1()
 
 		}
 	}
-	return total_squares;
+	return std::to_string(total_squares);
 }
 
-int day3_solver::solve_part2()
+std::string day3_solver::solve_part2()
 {
 	int total_squares = 0;
 	for (size_t i = 0; i < input.size() - 1; ++i) {
@@ -54,5 +54,5 @@ int day3_solver::solve_part2()
 
 		}
 	}
-	return total_squares;
+	return std::to_string(total_squares);
 }
