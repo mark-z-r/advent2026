@@ -54,6 +54,12 @@
     <ClCompile Include="day6.cxx">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="day7.ixx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="day7.cxx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Text Include="dat\day1_input.txt">

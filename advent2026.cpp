@@ -8,6 +8,7 @@ import day3;
 import day4;
 import day5;
 import day6;
+import day7;
 import day;
 
 void print_solutions(day_solver* const day) {

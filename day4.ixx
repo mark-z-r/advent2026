@@ -10,5 +10,6 @@ public:
 	std::string solve_part2() override;
 	day4_solver();
 private:
+	size_t required_instruction_count(const std::span<const char> barcode);
 	std::vector<std::vector<char>> barcodes;
 };

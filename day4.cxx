@@ -12,49 +12,12 @@ day4_solver::day4_solver() {
 	input_file.close();
 }
 
-
-bool matches_barcode(const std::vector<char>& instructions, const std::vector<char>& barcode) {
-	for (int i = 0; i < barcode.size(); ++i) {
-		if (instructions[i % instructions.size()] != barcode[i] && barcode[i] != '?') {
-			return false;
-		}
-	}
-	return true;
-}
-
-std::string day4_solver::solve_part1() {
-	return "Skipped"; // slow brute force solution, but it works for the small input size
-	int total_instructions = 0;
-	for (std::vector<char> barcode : barcodes) {
-		std::vector<char> instructions{};
-		for (int length = 1; length <= barcode.size(); ++length) {
-			instructions.assign(length, colors[0]);
-			for (size_t x = 0; x < std::pow(6, length); ++x) {
-				for (size_t i = 0; i < length; ++i) {
-					instructions[i] = colors[(x / static_cast<int>(std::pow(6, i))) % 6];
-				}
-					if (matches_barcode(instructions, barcode)) {
-						total_instructions += length;
-						goto next_barcode;
-					}
-
-			}
-		}
-		next_barcode:
-	}
-	return std::to_string(total_instructions);
-}
-
-std::string day4_solver::solve_part2() {
-	std::vector<char> barcode;
-	for (std::vector<char> partial_barcode : barcodes) {
-		barcode.append_range(partial_barcode);
-	}
+size_t day4_solver::required_instruction_count(const std::span<const char> barcode) {
 	std::vector<char> instructions{};
-	for (int length = 1; length <= barcode.size(); ++length) {
+	for (size_t length = 1; length < barcode.size(); ++length) {
 		instructions.assign(std::begin(barcode), std::begin(barcode) + length);
-		for (int cycle = 0; cycle + length <= barcode.size(); cycle += length) {
-			for (int i = 0; i < length; ++i) {
+		for (size_t cycle = 0; cycle < barcode.size(); cycle += length) {
+			for (size_t i = 0; i < std::min(length, barcode.size() - cycle); ++i) {
 				if (barcode[cycle + i] != instructions[i] && barcode[cycle + i] != '?') {
 					if (instructions[i] == '?') {
 						instructions[i] = barcode[cycle + i];
@@ -64,8 +27,23 @@ std::string day4_solver::solve_part2() {
 				}
 			}
 		} // if we get here, we have a match
-		return std::to_string(length); // early return, since we are looking for the shortest length
+		return length;
 		next_length:
 	}
-	return "Error"; // should never happen
+	return barcode.size(); // A barcode of length N can always be matched by a instruction set of length N
+}
+std::string day4_solver::solve_part1() {
+	size_t total_length = 0;
+	for (auto& barcode : barcodes) {
+		total_length += required_instruction_count(barcode);
+	}
+	return std::to_string(total_length);
+}
+
+std::string day4_solver::solve_part2() {
+	std::vector<char> barcode;
+	for (const std::vector<char>& partial_barcode : barcodes) {
+		barcode.append_range(partial_barcode);
+	}
+	return std::to_string(required_instruction_count(barcode));
 }

@@ -159,6 +159,8 @@
     <ClCompile Include="day5.ixx" />
     <ClCompile Include="day6.cxx" />
     <ClCompile Include="day6.ixx" />
+    <ClCompile Include="day7.cxx" />
+    <ClCompile Include="day7.ixx" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="dat\day1_input.txt" />
