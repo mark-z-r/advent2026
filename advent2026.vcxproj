@@ -169,6 +169,7 @@
     <Text Include="dat\day4_input.txt" />
     <Text Include="dat\day5_input.txt" />
     <Text Include="dat\day6_input.txt" />
+    <Text Include="dat\day7_input.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

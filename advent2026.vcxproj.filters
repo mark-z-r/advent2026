@@ -80,5 +80,8 @@
     <Text Include="dat\day6_input.txt">
       <Filter>Resource Files</Filter>
     </Text>
+    <Text Include="dat\day7_input.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
   </ItemGroup>
 </Project>
